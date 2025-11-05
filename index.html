@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>National Parks Weather</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>US National Park Weather</h1>
+    <select id="parkSelect">
+      <option value="">Select a Park</option>
+    </select>
+  </header>
+
+  <div id="map"></div>
+
+  <div id="info" class="hidden">
+    <h2 id="parkName"></h2>
+    <div class="weather">
+      <span id="weatherIcon"></span>
+      <span id="weatherDesc"></span>
+      <div id="tempWind">
+      <span id="temp"></span>
+      <button id="unitToggle">°F</button>
+    </div>
+  </div>
+</div>
+
+  <script
+    src="https://unpkg.com/leaflet/dist/leaflet.js"
+  ></script>
+  <script src="script.js"></script>
+</body>
+</html>
